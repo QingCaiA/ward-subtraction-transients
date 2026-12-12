@@ -1,0 +1,564 @@
+$ lean --version
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+exit 0
+Independent three-move proof. SHA-256 uses LF line endings.
+7a82122fa08cb8e0ad9a237bf542e2a429ea400c8d2890c53a417805207f827d  Data.lean
+870dec44949e707aa8d16e1919fc0d44aa00e043f5b1b8ed29a009e7197dc5bb  Nim.lean
+5df5600cca96825650eefec5de4b6a3ba43ee773174eb923a0686bcb9f532c39  Rows.lean
+72b8c94bbe1e58c703b5e301d80645613be3dd17c7f1b63bcb0e91e02063762b  Wave.lean
+af12fef105269c3e59c1b052952ab73fee28e61c9f2f3b3549ebc4534fa2572e  Step.lean
+ee6404610cd1b890f916acd8592de20c098e6f124f6f7d8cd487d2c4cc771dfd  Initial.lean
+1d5bc01b0cef270c7135d58e6cca584efbe283f68f42cf8efcde9b95a3822a96  Growth.lean
+efa6020e6fc673dde276d643681f401ef877c7aa7c6cc590125af25d4320e5e5  Caps.lean
+c39de67727781a6bde5bc7651dfb75b4a6ca40eab62a41fb05f954df63c0bb71  Stable.lean
+768e436928c3b84e8e228854ca2c8e31edc49236cafcfc7d37f77e900162475d  Transfer.lean
+4450fdfd4b2e9eb79fdc478fb84e6523fa5634a873ccde222abd9b0b22babc9b  Formula.lean
+116a8d7580ec4f6e49224b7d0c1657681ebc9ce8bd74392caee55f8654d5323a  Primitive.lean
+221e2d631500c21c6d4831c7c1faccf98da2799b83f6a30b4fc23dbfe31a691f  Onset.lean
+313b3272bfba3cc96fd2344a3cdce4d7003337bce270d419d63e4a0c080eeb84  Arithmetic.lean
+072326aa157a965d21813773c777d1b3d919e8cd194b83745861eace158de957  Scale.lean
+7f136879fbc52f75b805264b9a2055e2b912e91ccc7d74f896d0366723b0dfb2  Delay.lean
+359a29e1264ae5be4415c6018c17deacaefc526c34c5a214eff8bb13b639da40  Periods.lean
+dc0dea463b856c1266bcf99ac61edc97f0affcaa4aeaf7f65fdd579f3ac5b652  Pulse.lean
+4cf18b42ed176abe6b9432bed664af2a7f719f913e887d944ba56892017b4592  Restrictions.lean
+ddce1df2314059b554bf438e86a057d5e5d22b5613b73eb18496935a3b4bdf9c  Inverse.lean
+4ccb697e5108f195ffa55fbd46612b56a9c8b7ec51c31b4539269d3c9d770685  Identification.lean
+c50be6bd3b36dc2191603924233869fd1366e1ce87e4be1adbd6c0d53a61c204  Sampling.lean
+76f1e732f1fe911e17decf444aed210e3a25132ed48d78110ad518eaa33441d2  Results.lean
+$ lean -DwarningAsError=true -o Data.olean Data.lean
+exit 0
+$ lean -DwarningAsError=true -o Nim.olean Nim.lean
+exit 0
+$ lean -DwarningAsError=true -o Rows.olean Rows.lean
+exit 0
+$ lean -DwarningAsError=true -o Wave.olean Wave.lean
+exit 0
+$ lean -DwarningAsError=true -o Step.olean Step.lean
+exit 0
+$ lean -DwarningAsError=true -o Initial.olean Initial.lean
+exit 0
+$ lean -DwarningAsError=true -o Growth.olean Growth.lean
+exit 0
+$ lean -DwarningAsError=true -o Caps.olean Caps.lean
+exit 0
+$ lean -DwarningAsError=true -o Stable.olean Stable.lean
+exit 0
+$ lean -DwarningAsError=true -o Transfer.olean Transfer.lean
+exit 0
+$ lean -DwarningAsError=true -o Formula.olean Formula.lean
+exit 0
+$ lean -DwarningAsError=true -o Primitive.olean Primitive.lean
+exit 0
+$ lean -DwarningAsError=true -o Onset.olean Onset.lean
+exit 0
+$ lean -DwarningAsError=true -o Arithmetic.olean Arithmetic.lean
+exit 0
+$ lean -DwarningAsError=true -o Scale.olean Scale.lean
+exit 0
+$ lean -DwarningAsError=true -o Delay.olean Delay.lean
+exit 0
+$ lean -DwarningAsError=true -o Periods.olean Periods.lean
+exit 0
+$ lean -DwarningAsError=true -o Pulse.olean Pulse.lean
+exit 0
+$ lean -DwarningAsError=true -o Restrictions.olean Restrictions.lean
+exit 0
+$ lean -DwarningAsError=true -o Inverse.olean Inverse.lean
+exit 0
+$ lean -DwarningAsError=true -o Identification.olean Identification.lean
+exit 0
+$ lean -DwarningAsError=true -o Sampling.olean Sampling.lean
+exit 0
+$ lean -DwarningAsError=true -o Results.olean Results.lean
+exit 0
+$ lean -DwarningAsError=true AuditResults.lean
+Ward.Params.a (w : Ward.Params) : Nat
+'Ward.Params.a' does not depend on any axioms
+Ward.Params.b (w : Ward.Params) : Nat
+'Ward.Params.b' does not depend on any axioms
+Ward.Params.c (w : Ward.Params) : Nat
+'Ward.Params.c' does not depend on any axioms
+Ward.Params.moves (w : Ward.Params) (d : Nat) : Prop
+'Ward.Params.moves' does not depend on any axioms
+Ward.Params.period (w : Ward.Params) : Nat
+'Ward.Params.period' does not depend on any axioms
+Ward.Params.qG (w : Ward.Params) : Nat
+'Ward.Params.qG' does not depend on any axioms
+Ward.Params.qO (w : Ward.Params) : Nat
+'Ward.Params.qO' does not depend on any axioms
+Ward.Covers (S : Nat → Prop) (g : Nat → Nat) (n : Nat) : Prop
+'Ward.Covers' does not depend on any axioms
+Ward.IsMex (P : Nat → Prop) (m : Nat) : Prop
+'Ward.IsMex' does not depend on any axioms
+Ward.mex (P : Nat → Prop) : Nat
+'Ward.mex' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.sg (S : Nat → Prop) (n : Nat) : Nat
+'Ward.sg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.sgAux (S : Nat → Prop) (n : Nat) :
+  Ward.sg S n ≤ n ∧ Ward.IsMex (fun k => ∃ d, S d ∧ ∃ _h, Ward.sg S (n - d) = k) (Ward.sg S n)
+'Ward.sgAux' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.sg_iff (S : Nat → Prop) (pos : ∀ (d : Nat), S d → 0 < d) (g : Nat → Nat) :
+  Ward.sg S = g ↔ (∀ (d : Nat), S d → ∀ (n : Nat), g (n + d) ≠ g n) ∧ ∀ (n : Nat), Ward.Covers S g n
+'Ward.sg_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.wave (w : Ward.Params) (t : Nat) : Nat
+'Ward.Params.wave' does not depend on any axioms
+Ward.Params.L (w : Ward.Params) : Nat
+'Ward.Params.L' does not depend on any axioms
+Ward.Params.u (w : Ward.Params) : Nat
+'Ward.Params.u' does not depend on any axioms
+Ward.Params.v (w : Ward.Params) : Nat
+'Ward.Params.v' does not depend on any axioms
+Ward.Params.gap (w : Ward.Params) : Nat
+'Ward.Params.gap' does not depend on any axioms
+Ward.Params.first (w : Ward.Params) (t : Nat) : Nat
+'Ward.Params.first' does not depend on any axioms
+Ward.Params.red (w : Ward.Params) (m t : Nat) : Nat
+'Ward.Params.red' does not depend on any axioms
+Ward.Params.green (w : Ward.Params) (m t : Nat) : Nat
+'Ward.Params.green' does not depend on any axioms
+Ward.Params.blue (w : Ward.Params) (m t : Nat) : Nat
+'Ward.Params.blue' does not depend on any axioms
+Ward.Params.A (w : Ward.Params) (t : Nat) : Nat
+'Ward.Params.A' does not depend on any axioms
+Ward.Params.B (w : Ward.Params) (t : Nat) : Nat
+'Ward.Params.B' does not depend on any axioms
+Ward.Params.fringe (w : Ward.Params) (label t : Nat) : Nat
+'Ward.Params.fringe' does not depend on any axioms
+Ward.Params.C (w : Ward.Params) (t : Nat) : Nat
+'Ward.Params.C' does not depend on any axioms
+Ward.Params.D (w : Ward.Params) (t : Nat) : Nat
+'Ward.Params.D' does not depend on any axioms
+Ward.Params.E (w : Ward.Params) (t : Nat) : Nat
+'Ward.Params.E' does not depend on any axioms
+Ward.Params.row (w : Ward.Params) (j t : Nat) : Nat
+'Ward.Params.row' does not depend on any axioms
+Ward.Params.col (w : Ward.Params) (n : Nat) : Nat
+'Ward.Params.col' does not depend on any axioms
+Ward.Params.word (w : Ward.Params) (n : Nat) : Nat
+'Ward.Params.word' does not depend on any axioms
+Ward.Params.tail (w : Ward.Params) (n : Nat) : Nat
+'Ward.Params.tail' does not depend on any axioms
+Ward.Params.L_spec (w : Ward.Params) : 4 * w.x ≤ w.L ∧ w.P = w.L + w.r ∧ 2 * w.x ∣ w.L
+'Ward.Params.L_spec' depends on axioms: [propext, Quot.sound]
+Ward.Params.wave_zero (w : Ward.Params) (t : Nat) (h : t < w.x) : w.wave t = 1
+'Ward.Params.wave_zero' depends on axioms: [propext, Quot.sound]
+Ward.Params.wave_flip (w : Ward.Params) (t : Nat) : w.wave (t + w.x) + w.wave t = 1
+'Ward.Params.wave_flip' depends on axioms: [propext, Quot.sound]
+Ward.Params.near_wave (w : Ward.Params) (m t : Nat) (h : 2 * w.x ∣ m) :
+  (m ≤ t → t < m + w.x → w.wave t = 1) ∧
+    (m + w.x ≤ t → t < m + 2 * w.x → w.wave t = 0) ∧
+      (t < m → m ≤ t + w.x → w.wave t = 0) ∧ (t + w.x < m → m ≤ t + 2 * w.x → w.wave t = 1)
+'Ward.Params.near_wave' depends on axioms: [propext, Quot.sound]
+Ward.Params.isNext (m a b c : Nat) : Prop
+'Ward.Params.isNext' does not depend on any axioms
+Ward.Params.step (w : Ward.Params) (f g h j : Nat → Nat) : Prop
+'Ward.Params.step' does not depend on any axioms
+Ward.Params.emptyRow : Nat → Nat
+'Ward.Params.emptyRow' does not depend on any axioms
+Ward.Params.past (w : Ward.Params) (j l : Nat) : Nat → Nat
+'Ward.Params.past' does not depend on any axioms
+Ward.Params.cuts (w : Ward.Params) : w.u + w.v = w.r ∧ w.u + w.gap = w.x ∧ (w.gap = 0 ∨ w.v = 0)
+'Ward.Params.cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.initial (w : Ward.Params) : w.step Ward.Params.emptyRow Ward.Params.emptyRow Ward.Params.emptyRow w.first
+'Ward.Params.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.second (w : Ward.Params) : w.step Ward.Params.emptyRow Ward.Params.emptyRow w.first (w.green 0)
+'Ward.Params.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.third (w : Ward.Params) : w.step Ward.Params.emptyRow w.first (w.green 0) (w.blue 0)
+'Ward.Params.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.fourth (w : Ward.Params) : w.step w.first (w.green 0) (w.blue 0) (w.red (2 * w.x))
+'Ward.Params.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.growGreen (w : Ward.Params) (m : Nat) (hm : 2 * w.x ≤ m) (hM : m + 4 * w.x ≤ w.L) (hdm : 2 * w.x ∣ m) :
+  w.step (w.green (m - 2 * w.x)) (w.blue (m - 2 * w.x)) (w.red m) (w.green m)
+'Ward.Params.growGreen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.growBlue (w : Ward.Params) (m : Nat) (hm : 2 * w.x ≤ m) (hM : m + 4 * w.x ≤ w.L) (hdm : 2 * w.x ∣ m) :
+  w.step (w.blue (m - 2 * w.x)) (w.red m) (w.green m) (w.blue m)
+'Ward.Params.growBlue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.growRed (w : Ward.Params) (m : Nat) (hm : 2 * w.x ≤ m) (hM : m + 4 * w.x ≤ w.L) (hdm : 2 * w.x ∣ m) :
+  w.step (w.red m) (w.green m) (w.blue m) (w.red (m + 2 * w.x))
+'Ward.Params.growRed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.capA (w : Ward.Params) :
+  w.step (w.green (w.L - 4 * w.x)) (w.blue (w.L - 4 * w.x)) (w.red (w.L - 2 * w.x)) w.A
+'Ward.Params.capA' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.capB (w : Ward.Params) : w.step (w.blue (w.L - 4 * w.x)) (w.red (w.L - 2 * w.x)) w.A w.B
+'Ward.Params.capB' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.capC (w : Ward.Params) : w.step (w.red (w.L - 2 * w.x)) w.A w.B w.C
+'Ward.Params.capC' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.capD (w : Ward.Params) : w.step w.A w.B w.C w.D
+'Ward.Params.capD' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.capE (w : Ward.Params) : w.step w.B w.C w.D w.E
+'Ward.Params.capE' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.capF (w : Ward.Params) : w.step w.C w.D w.E w.E
+'Ward.Params.capF' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.capG (w : Ward.Params) : w.step w.D w.E w.E w.E
+'Ward.Params.capG' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.steady (w : Ward.Params) : w.step w.E w.E w.E w.E
+'Ward.Params.steady' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.transfer (w : Ward.Params) (h : ∀ (j : Nat), w.step (w.past j 3) (w.past j 2) (w.past j 1) (w.row j)) :
+  Ward.sg w.moves = w.word
+'Ward.Params.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.formula (w : Ward.Params) : Ward.sg w.moves = w.word
+'Ward.Params.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.primitive {P x d : Nat} (hx : 0 < x) (hp : 4 * x < P)
+  (h : ∀ (i : Nat), i < P → (x ≤ (i + d) % P % (2 * x) ↔ x ≤ i % (2 * x))) : (if 2 * x ∣ P then 2 * x else P) ∣ d
+'Ward.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.onsetG (w : Ward.Params) :
+  (∀ (n : Nat), w.qG ≤ n → w.word n = w.tail n) ∧ w.word (w.qG - 1) ≠ w.tail (w.qG - 1)
+'Ward.Params.onsetG' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.onsetO (w : Ward.Params) :
+  (∀ (n : Nat), w.qO ≤ n → (w.word n = 0 ↔ w.tail n = 0)) ∧ ¬(w.word (w.qO - 1) = 0 ↔ w.tail (w.qO - 1) = 0)
+'Ward.Params.onsetO' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.geometry (w : Ward.Params) :
+  0 < w.a ∧
+    2 * w.a < w.b ∧
+      w.b < w.c ∧ w.c < 3 * w.a ∧ w.b = 2 * w.a + w.x ∧ w.c = w.b + 2 * w.x ∧ w.a + w.c = w.P * 3 ∧ w.b + w.c = w.P * 4
+'Ward.Params.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.cross_gcd (w : Ward.Params) : (w.a + w.c).gcd (w.b + w.c) = w.P
+'Ward.Params.cross_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.collapse_iff (w : Ward.Params) : 2 * w.x ∣ w.P ↔ w.r = 0
+'Ward.Params.collapse_iff' depends on axioms: [propext, Quot.sound]
+Ward.Params.ward_case_II (w : Ward.Params) :
+  0 < w.period ∧
+    w.c ≠ w.a + w.b ∧
+      (w.period ∣ w.a + w.b ↔ w.r = 0) ∧
+        w.period ∣ w.a + w.c ∧
+          w.period ∣ w.b + w.c ∧
+            w.period =
+              (if w.period ∣ w.a + w.b then w.a + w.b else 0).gcd
+                ((if w.period ∣ w.a + w.c then w.a + w.c else 0).gcd (if w.period ∣ w.b + w.c then w.b + w.c else 0))
+'Ward.Params.ward_case_II' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.delay (w : Ward.Params) :
+  (w.r = 0 → w.qG = w.qO + w.a) ∧
+    (w.r ≠ 0 → w.qG = w.qO + 3 * w.a + (w.x - (w.r - w.x)) ∧ w.qO + 3 * w.a < w.qG ∧ 3 * w.qG < 3 * w.qO + 10 * w.a)
+'Ward.Params.delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.bounds (w : Ward.Params) : 0 < w.qO ∧ w.qO < w.qG ∧ w.qG < w.b * w.c
+'Ward.Params.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.move_gcd (w : Ward.Params) : w.a.gcd (w.b.gcd w.c) = w.P.gcd w.x
+'Ward.Params.move_gcd' depends on axioms: [propext, Quot.sound]
+Ward.Params.flammenkamp_six (w : Ward.Params) :
+  w.c ≠ w.a + w.b ∧
+    w.qO < w.b * w.c ∧
+      (w.period ∣ w.a + w.b ∨ w.period ∣ w.a + w.c ∨ w.period ∣ w.b + w.c) ∧
+        w.period < w.a + w.b ∧
+          w.period < w.a + w.c ∧
+            w.period < w.b + w.c ∧
+              (¬w.period ∣ w.a + w.b ∧
+                  w.period ∣ w.a + w.c ∧ w.period ∣ w.b + w.c ∧ w.period = (w.a + w.c).gcd (w.b + w.c) ∨
+                w.period ∣ w.a + w.b ∧
+                  w.period ∣ w.a + w.c ∧
+                    w.period ∣ w.b + w.c ∧
+                      w.period = 2 * w.a.gcd (w.b.gcd w.c) ∧
+                        (w.a.gcd (w.b.gcd w.c) = 1 → w.a % 2 = 1 ∧ w.b % 2 = 1 ∧ w.c % 2 = 1))
+'Ward.Params.flammenkamp_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.fixed_two (w : Ward.Params) (hx : w.x = 1) (hr : w.r = 0) :
+  w.a + 1 = 2 * w.k ∧
+    w.b + 1 = 4 * w.k ∧
+      w.c = 4 * w.k + 1 ∧
+        w.a.gcd (w.b.gcd w.c) = 1 ∧
+          w.period = 2 ∧
+            w.qG + 6 * w.k = 6 * w.k ^ 2 + 2 ∧
+              w.qO + 8 * w.k = 6 * w.k ^ 2 + 3 ∧
+                8 * w.qG + 18 * w.c = 3 * w.c ^ 2 + 31 ∧ 8 * w.qO + 22 * w.c = 3 * w.c ^ 2 + 43
+'Ward.Params.fixed_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.unit_odd (w : Ward.Params) (hx : w.x = 1) (hr : w.r = 1) :
+  w.a = 2 * w.k ∧
+    w.b = 4 * w.k + 1 ∧
+      w.c = 4 * w.k + 3 ∧
+        w.a.gcd (w.b.gcd w.c) = 1 ∧
+          w.period = 2 * w.k + 1 ∧
+            w.qG = 6 * w.k ^ 2 + 7 * w.k + 2 ∧
+              w.qO = 6 * w.k ^ 2 + w.k + 1 ∧
+                8 * w.qG + 4 * w.c = 3 * w.c ^ 2 + 1 ∧ 8 * w.qO + 16 * w.c = 3 * w.c ^ 2 + 29
+'Ward.Params.unit_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.sharp_envelope (w : Ward.Params) :
+  8 * w.qG + 4 * w.c ≤ 3 * w.c ^ 2 + 1 ∧
+    8 * w.qO + 16 * w.c ≤ 3 * w.c ^ 2 + 29 ∧
+      (8 * w.qG + 4 * w.c = 3 * w.c ^ 2 + 1 ↔ w.x = 1 ∧ w.r = 1) ∧
+        (8 * w.qO + 16 * w.c = 3 * w.c ^ 2 + 29 ↔ w.x = 1 ∧ w.r = 1)
+'Ward.Params.sharp_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.evenExample (j : Nat) : Ward.Params
+'Ward.Params.evenExample' depends on axioms: [propext, Quot.sound]
+Ward.Params.oddExample (j : Nat) : Ward.Params
+'Ward.Params.oddExample' depends on axioms: [propext, Quot.sound]
+Ward.Params.envelope_attained (N : Nat) :
+  ∃ v,
+    N < v.c ∧ v.a.gcd (v.b.gcd v.c) = 1 ∧ 8 * v.qG + 4 * v.c = 3 * v.c ^ 2 + 1 ∧ 8 * v.qO + 16 * v.c = 3 * v.c ^ 2 + 29
+'Ward.Params.envelope_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.quadratic_sharp (n d N : Nat) (h : 8 * n < 3 * d) :
+  ∃ v, N < v.c ∧ v.a.gcd (v.b.gcd v.c) = 1 ∧ v.period = 2 ∧ n * v.c ^ 2 < d * v.qO ∧ d * v.qO < d * v.qG
+'Ward.Params.quadratic_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.scale (w : Ward.Params) :
+  3 * w.c ^ 2 + 43 * w.x ^ 2 ≤ 8 * w.x * w.qO + 22 * w.x * w.c ∧
+    (3 * w.c ^ 2 + 43 * w.x ^ 2 = 8 * w.x * w.qO + 22 * w.x * w.c ↔ w.r = 0) ∧
+      8 * w.x * w.qO < 8 * w.x * w.qG ∧ 8 * w.x * w.qG + 5 * w.x ^ 2 < 3 * w.c ^ 2 + 2 * w.x * w.c
+'Ward.Params.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.delay_range (w : Ward.Params) (hr : w.r ≠ 0) :
+  3 * w.a < w.qG - w.qO ∧ (2 * w.k - 1) * (w.qG - w.qO - 3 * w.a) < w.a
+'Ward.Params.delay_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.delay_spectrum (k n d : Nat) (hk : 2 ≤ k) (hd : 0 < d) :
+  (∃ w, w.k = k ∧ w.r ≠ 0 ∧ w.a.gcd (w.b.gcd w.c) = 1 ∧ d * (w.qG - w.qO) = (3 * d + n) * w.a) ↔
+    0 < n ∧ (2 * k - 1) * n < d
+'Ward.Params.delay_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.delay_unique {u v : Ward.Params} (hk : u.k = v.k) (hu : u.r ≠ 0) (hv : v.r ≠ 0)
+  (gu : u.a.gcd (u.b.gcd u.c) = 1) (gv : v.a.gcd (v.b.gcd v.c) = 1) (hd : (u.qG - u.qO) * v.a = (v.qG - v.qO) * u.a) :
+  u = v
+'Ward.Params.delay_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.zero_cycle (w : Ward.Params) (i : Nat) : w.E i = 0 ↔ w.x ≤ i % (2 * w.x)
+'Ward.Params.zero_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.tail_shift (w : Ward.Params) (n d : Nat) (hd : w.period ∣ d) : w.tail (n + d) = w.tail n
+'Ward.Params.tail_shift' depends on axioms: [propext, Quot.sound]
+Ward.Params.outcome_period_iff (w : Ward.Params) (s d : Nat) :
+  (0 < d ∧ ∀ (n : Nat), s ≤ n → (Ward.sg w.moves (n + d) = 0 ↔ Ward.sg w.moves n = 0)) ↔ 0 < d ∧ w.qO ≤ s ∧ w.period ∣ d
+'Ward.Params.outcome_period_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.grundy_period_iff (w : Ward.Params) (s d : Nat) :
+  (0 < d ∧ ∀ (n : Nat), s ≤ n → Ward.sg w.moves (n + d) = Ward.sg w.moves n) ↔ 0 < d ∧ w.qG ≤ s ∧ w.period ∣ d
+'Ward.Params.grundy_period_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.extra (w : Ward.Params) : Nat
+'Ward.Params.extra' does not depend on any axioms
+Ward.Params.four (w : Ward.Params) (d : Nat) : Prop
+'Ward.Params.four' does not depend on any axioms
+Ward.Params.finish (w : Ward.Params) : Nat
+'Ward.Params.finish' does not depend on any axioms
+Ward.Params.pulse (w : Ward.Params) (n : Nat) : Prop
+'Ward.Params.pulse' does not depend on any axioms
+Ward.Params.perturbed (w : Ward.Params) (n : Nat) : Nat
+'Ward.Params.perturbed' does not depend on any axioms
+Ward.Params.normal (w : Ward.Params) (j t : Nat) : Nat
+'Ward.Params.normal' does not depend on any axioms
+Ward.Params.front (w : Ward.Params) {j t : Nat} : w.normal (j + 5) (t + w.x) ≠ w.normal j t
+'Ward.Params.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.four_sg (w : Ward.Params) (h : w.r = w.x) (hw : Ward.sg w.moves = w.word) : Ward.sg w.four = w.perturbed
+'Ward.Params.four_sg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.extra_effect (w : Ward.Params) (h : w.r = w.x) (hw : Ward.sg w.moves = w.word) (n : Nat) :
+  (w.pulse n → Ward.sg w.moves n = 2 ∧ Ward.sg w.four n = 3) ∧
+    (¬w.pulse n → Ward.sg w.four n = Ward.sg w.moves n) ∧ (Ward.sg w.four n = 0 ↔ Ward.sg w.moves n = 0)
+'Ward.Params.extra_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.finish_delay (w : Ward.Params) (h : w.r = w.x) : w.finish = w.qG + 3 * w.P
+'Ward.Params.finish_delay' depends on axioms: [propext, Quot.sound]
+Ward.Params.extra_period_iff (w : Ward.Params) (h : w.r = w.x) (hw : Ward.sg w.moves = w.word) (s d : Nat) :
+  (0 < d ∧ ∀ (n : Nat), s ≤ n → Ward.sg w.four (n + d) = Ward.sg w.four n) ↔
+    w.finish ≤ s ∧ 0 < d ∧ ∀ (n : Nat), s ≤ n → Ward.sg w.moves (n + d) = Ward.sg w.moves n
+'Ward.Params.extra_period_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.extra_collision (w : Ward.Params) (hrx : w.r ≠ w.x) :
+  ∃ n,
+    w.word n = 0 ∧
+      w.word (n + (5 * w.P - w.x)) = 0 ∧
+        n + (5 * w.P - w.x) = if w.r < w.x then (3 * w.k - 1) * w.P + w.r else (3 * w.k + 2) * w.P
+'Ward.Params.extra_collision' depends on axioms: [propext, Quot.sound]
+Ward.Params.zero_restriction (w : Ward.Params) (d : Nat) (h : ∀ (n : Nat), w.word n = 0 → w.word (n + d) ≠ 0) :
+  w.moves d ∨ w.r = w.x ∧ d = 5 * w.P - w.x
+'Ward.Params.zero_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.prefix_forces (w : Ward.Params) (S : Nat → Prop) (pos : ∀ (d : Nat), S d → 0 < d)
+  (small : ∀ (d : Nat), S d → d ≤ 5 * w.P - w.x)
+  (ho : ∀ (n : Nat), n < 5 * w.P - w.x → (Ward.sg S n = 0 ↔ w.word n = 0)) :
+  S = w.moves ∨ S = fun d => w.moves d ∨ d = 5 * w.P - w.x
+'Ward.Params.prefix_forces' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.outcome_restrictions (w : Ward.Params) (S : Nat → Prop) (pos : ∀ (d : Nat), S d → 0 < d)
+  (ho : ∀ (n : Nat), Ward.sg S n = 0 ↔ w.word n = 0) :
+  S = w.moves ∨ w.r = w.x ∧ S = fun d => w.moves d ∨ d = 5 * w.P - w.x
+'Ward.Params.outcome_restrictions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.outcome_classification (w : Ward.Params) (S : Nat → Prop) (pos : ∀ (d : Nat), S d → 0 < d) :
+  (∀ (n : Nat), Ward.sg S n = 0 ↔ Ward.sg w.moves n = 0) ↔ S = w.moves ∨ w.r = w.x ∧ S = w.four
+'Ward.Params.outcome_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.single_change (w : Ward.Params) (h : w.r = w.x) :
+  Ward.sg w.four = w.perturbed ∧
+    w.finish = w.qG + 3 * w.P ∧
+      (∀ (n : Nat),
+          (w.finish - w.x ≤ n ∧ n < w.finish → Ward.sg w.moves n = 2 ∧ Ward.sg w.four n = 3) ∧
+            (¬(w.finish - w.x ≤ n ∧ n < w.finish) → Ward.sg w.four n = Ward.sg w.moves n) ∧
+              (Ward.sg w.four n = 0 ↔ Ward.sg w.moves n = 0)) ∧
+        ∀ (s d : Nat),
+          (0 < d ∧ ∀ (n : Nat), s ≤ n → Ward.sg w.four (n + d) = Ward.sg w.four n) ↔
+            0 < d ∧ w.qG + 3 * w.P ≤ s ∧ w.P ∣ d
+'Ward.Params.single_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.sg_classification (w : Ward.Params) (S : Nat → Prop) (pos : ∀ (d : Nat), S d → 0 < d) :
+  Ward.sg S = Ward.sg w.moves ↔ S = w.moves
+'Ward.Params.sg_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.rigidity_iff (w : Ward.Params) :
+  (∀ (S : Nat → Prop),
+      (∀ (d : Nat), S d → 0 < d) →
+        (∀ (n : Nat), Ward.sg S n = 0 ↔ Ward.sg w.moves n = 0) → Ward.sg S = Ward.sg w.moves) ↔
+    w.r ≠ w.x
+'Ward.Params.rigidity_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.hit (w : Ward.Params) : Nat
+'Ward.Params.hit' does not depend on any axioms
+Ward.Params.hit_bound (w : Ward.Params) : w.extra ≤ w.hit
+'Ward.Params.hit_bound' depends on axioms: [propext, Quot.sound]
+Ward.Params.first_difference (w : Ward.Params) (hw : Ward.sg w.moves = w.word) :
+  (∀ (n : Nat), n < w.hit → Ward.sg w.four n = Ward.sg w.moves n) ∧
+    Ward.sg w.four w.hit ≠ Ward.sg w.moves w.hit ∧
+      (w.r ≠ w.x → Ward.sg w.moves w.hit = 0 ∧ Ward.sg w.four w.hit ≠ 0) ∧
+        (w.r = w.x → Ward.sg w.moves w.hit = 2 ∧ Ward.sg w.four w.hit = 3)
+'Ward.Params.first_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.identifies (w : Ward.Params) (R : Nat → Nat → Prop) (N : Nat) : Prop
+'Ward.Params.identifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.identification (w : Ward.Params) (hw : Ward.sg w.moves = w.word) (N : Nat) :
+  (w.identifies Eq N ↔ w.hit < N) ∧ (w.identifies (fun i j => i = 0 ↔ j = 0) N ↔ w.r ≠ w.x ∧ w.hit < N)
+'Ward.Params.identification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.recognition (w : Ward.Params) (N : Nat) :
+  (w.identifies Eq N ↔ w.hit < N) ∧ (w.identifies (fun i j => i = 0 ↔ j = 0) N ↔ w.r ≠ w.x ∧ w.hit < N)
+'Ward.Params.recognition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.hit_envelope (w : Ward.Params) :
+  50 * w.x * w.hit + 12 * w.x ^ 2 ≤ 3 * w.extra ^ 2 + 41 * w.x * w.extra ∧
+    (50 * w.x * w.hit + 12 * w.x ^ 2 = 3 * w.extra ^ 2 + 41 * w.x * w.extra ↔ w.r = w.x)
+'Ward.Params.hit_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.long_agreement (n d N : Nat) (h : 50 * n < 3 * d) :
+  ∃ v,
+    N < v.extra ∧
+      v.a.gcd (v.b.gcd v.c) = 1 ∧
+        v.period = 2 ∧
+          v.x = 1 ∧
+            v.r = 0 ∧
+              50 * v.hit + 4 * v.extra + 7 = 3 * v.extra ^ 2 ∧
+                n * v.extra ^ 2 < d * v.hit ∧
+                  (∀ (i : Nat), i < v.hit → Ward.sg v.four i = Ward.sg v.moves i) ∧
+                    Ward.sg v.moves v.hit = 0 ∧ Ward.sg v.four v.hit ≠ 0
+'Ward.Params.long_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.make (P x : Nat) (hx : 0 < x) (hp : 4 * x < P) : Ward.Params
+'Ward.Params.make' depends on axioms: [propext, Quot.sound]
+Ward.Params.parameters (w : Ward.Params) : w.P / (2 * w.x) = w.k ∧ w.P % (2 * w.x) = w.r
+'Ward.Params.parameters' depends on axioms: [propext, Quot.sound]
+Ward.Params.ward_slice (a b c : Nat) (hab : 2 * a < b) (hbc : b < c) (hca : c < 3 * a)
+  (line : c - b = 2 * (b - 2 * a)) :
+  ∃ w,
+    w.a = a ∧
+      w.b = b ∧
+        w.c = c ∧
+          w.x = b - 2 * a ∧
+            w.P = b - a ∧
+              w.k = (b - a) / (2 * (b - 2 * a)) ∧
+                w.r = (b - a) % (2 * (b - 2 * a)) ∧
+                  (Ward.sg fun d => d = a ∨ d = b ∨ d = c) = w.word ∧
+                    0 < w.qO ∧
+                      w.qO < w.qG ∧
+                        w.qG < b * c ∧
+                          (∀ (s d : Nat),
+                              (0 < d ∧ ∀ (n : Nat), s ≤ n → Ward.sg w.moves (n + d) = Ward.sg w.moves n) ↔
+                                0 < d ∧ w.qG ≤ s ∧ w.period ∣ d) ∧
+                            (∀ (s d : Nat),
+                                (0 < d ∧ ∀ (n : Nat), s ≤ n → (Ward.sg w.moves (n + d) = 0 ↔ Ward.sg w.moves n = 0)) ↔
+                                  0 < d ∧ w.qO ≤ s ∧ w.period ∣ d) ∧
+                              0 < w.period ∧
+                                c ≠ a + b ∧
+                                  (w.period ∣ a + b ↔ w.r = 0) ∧
+                                    w.period ∣ a + c ∧
+                                      w.period ∣ b + c ∧
+                                        w.period =
+                                          (if w.period ∣ a + b then a + b else 0).gcd
+                                            ((if w.period ∣ a + c then a + c else 0).gcd
+                                              (if w.period ∣ b + c then b + c else 0))
+'Ward.Params.ward_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+PASS Results | 69 public theorems and 45 definitions | 0 prior declarations | allowed ['Classical.choice', 'Quot.sound', 'propext']
+$ leanchecker --fresh --verbose Results
+replaying Results with --fresh
+exit 0
+PASS Results | fresh kernel replay of import closure
+Comparison dependency https://github.com/QingCaiA/subtraction-intervals.git @ 2c354f5fbae4824e0779736646f04a87c36da093
+$ git init -q legacy
+exit 0
+$ git -C legacy fetch -q --depth=1 https://github.com/QingCaiA/subtraction-intervals.git 2c354f5fbae4824e0779736646f04a87c36da093
+exit 0
+$ git -C legacy checkout -q --detach 2c354f5fbae4824e0779736646f04a87c36da093
+exit 0
+da1ec284d2cf5e6897e5e9a4c5b8b10ab30e5461c67ec1dc5520b058589b9cee  Basic.lean
+$ lean -DwarningAsError=true -o Basic.olean Basic.lean
+exit 0
+24bc137e57965f101c214fe741c3a086af0ac273e31c1c0ee1842ee7e52fc122  Period.lean
+$ lean -DwarningAsError=true -o Period.olean Period.lean
+exit 0
+6ce6a43f2168eab63f6520fbd23cc946bb018fd44a36ee4a65e8ee3d4526c539  Expansion.lean
+$ lean -DwarningAsError=true -o Expansion.olean Expansion.lean
+exit 0
+1fd38f85e0579e37c243f9347e29ee08101853be1d140276d571f3696f995437  Coverage.lean
+$ lean -DwarningAsError=true -o Coverage.olean Coverage.lean
+exit 0
+a923fc2b3aca528c9ae906a3688ea680930a675ae3c5eb502eb937dd08512132  Game.lean
+$ lean -DwarningAsError=true -o Game.olean Game.lean
+exit 0
+bdadebe52fb3eee52cc9cc4716619ed7504b55f4d79194c5d824169b5218cf44  Sharp.lean
+$ lean -DwarningAsError=true -o Sharp.olean Sharp.lean
+exit 0
+9246738f3951c5fe29eb2b5cbb3904daf1544ee875a097eccdeee6dfa8630eff  Classification.lean
+$ lean -DwarningAsError=true -o Classification.olean Classification.lean
+exit 0
+ef47347641942c0203a47f0bfe7ff7630fa768d11eb42ec41fbd2032d8500771  Maki.lean
+$ lean -DwarningAsError=true -o Maki.olean Maki.lean
+exit 0
+9dc54531ab9ba39765a06a826303cfe6a3b013591eac9a2eb94aca11931fd380  Recognition.lean
+$ lean -DwarningAsError=true -o Recognition.olean Recognition.lean
+exit 0
+3c75f418f45c3ae2dccac5b01e99e25aa61ae8d571ece83d63b7ba8119633165  Prefixes.lean
+$ lean -DwarningAsError=true -o Prefixes.olean Prefixes.lean
+exit 0
+1b04ed427840c659202603a8480baa07cf7ff218b0a517bb695bf6df156ed9ae  Compare.lean
+$ lean -DwarningAsError=true -o Compare.olean Compare.lean
+exit 0
+$ lean -DwarningAsError=true AuditCompare.lean
+Ward.Params.band18 (w : Ward.Params) : Band.Params
+'Ward.Params.band18' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.interval (w : Ward.Params) (d : Nat) : Prop
+'Ward.Params.interval' does not depend on any axioms
+Ward.Params.legacy_sg (S : Nat → Prop) (pos : ∀ (d : Nat), S d → 0 < d) : Ward.sg S = Band.sg S
+'Ward.Params.legacy_sg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.interval_periods (w : Ward.Params) (s d : Nat) :
+  0 < w.band18.period ∧
+    ((0 < d ∧ ∀ (n : Nat), s ≤ n → Ward.sg w.interval (n + d) = Ward.sg w.interval n) ↔
+        0 < d ∧ w.band18.grundyStart ≤ s ∧ w.band18.period ∣ d) ∧
+      ((0 < d ∧ ∀ (n : Nat), s ≤ n → (Ward.sg w.interval (n + d) = 0 ↔ Ward.sg w.interval n = 0)) ↔
+        0 < d ∧ w.band18.outcomeStart ≤ s ∧ w.band18.period ∣ d)
+'Ward.Params.interval_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.first_divergence (w : Ward.Params) :
+  (∀ (n : Nat), n < 4 * w.P - 2 * w.x → Ward.sg w.moves n = Ward.sg w.interval n) ∧
+    Ward.sg w.moves (4 * w.P - 2 * w.x) = 0 ∧ Ward.sg w.interval (4 * w.P - 2 * w.x) = 4
+'Ward.Params.first_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.interval_data (w : Ward.Params) :
+  (w.band18.period = if w.P < 6 * w.x then 4 * w.P else if w.P = 6 * w.x then 8 * w.x else 3 * w.P - 2 * w.x) ∧
+    w.band18.outcomeStart = w.b + min (2 * w.x) (w.P - 4 * w.x) ∧ w.band18.grundyStart = 4 * w.P - w.x - (5 * w.x - w.P)
+'Ward.Params.interval_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.comparison (w : Ward.Params) :
+  w.period < w.band18.period ∧
+    w.band18.outcomeStart < w.band18.grundyStart ∧
+      w.band18.grundyStart < w.qO ∧ w.qO < w.qG ∧ (w.period ∣ w.band18.period ↔ w.r = 0 ∨ w.k = 2)
+'Ward.Params.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ward.Params.one_move (N : Nat) :
+  ∃ w,
+    w.x = 1 ∧
+      w.r = 0 ∧
+        w.c > N ∧
+          w.a.gcd (w.b.gcd w.c) = 1 ∧
+            w.b < w.b + 1 ∧
+              w.b + 1 < w.c ∧
+                (w.interval = fun d => w.moves d ∨ d = w.b + 1) ∧
+                  w.period = 2 ∧
+                    N * w.period < w.band18.period ∧
+                      N * w.band18.grundyStart < w.qO ∧
+                        N * w.band18.outcomeStart < w.qO ∧ N * w.band18.grundyStart < w.qG
+'Ward.Params.one_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+Band.sg (S : Nat → Prop) (n : Nat) : Nat
+'Band.sg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Band.sg_iff (S : Nat → Prop) (pos : ∀ (d : Nat), S d → 0 < d) (g : Nat → Nat) :
+  Band.sg S = g ↔ (∀ (d : Nat), S d → ∀ (n : Nat), g (n + d) ≠ g n) ∧ ∀ (n : Nat), Band.Covers S g n
+'Band.sg_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Band.Params.band_pos (w : Band.Params) (d : Nat) (hd : w.band d) : 0 < d
+'Band.Params.band_pos' depends on axioms: [propext, Quot.sound]
+Band.Params.band_sg (w : Band.Params) : Band.sg w.band = w.g
+'Band.Params.band_sg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Band.Params.period_pos (w : Band.Params) : 0 < w.period
+'Band.Params.period_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Band.Params.outcome_period_iff (w : Band.Params) (s p : Nat) :
+  (0 < p ∧ ∀ (n : Nat), s ≤ n → (w.g (n + p) = 0 ↔ w.g n = 0)) ↔ 0 < p ∧ w.outcomeStart ≤ s ∧ w.period ∣ p
+'Band.Params.outcome_period_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Band.Params.grundy_period_iff (w : Band.Params) (s p : Nat) :
+  (0 < p ∧ ∀ (n : Nat), s ≤ n → w.g (n + p) = w.g n) ↔ 0 < p ∧ w.grundyStart ≤ s ∧ w.period ∣ p
+'Band.Params.grundy_period_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Band.Params.triple_break (w : Band.Params) (hxy : w.x < w.y) :
+  have n₀ := 2 * w.a + w.b + w.x;
+  (∀ (n : Nat), n < n₀ → Band.sg w.triple n = w.g n) ∧ Band.sg w.triple n₀ = 0 ∧ w.g n₀ = 4
+'Band.Params.triple_break' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+PASS Compare | 6 public theorems and 2 definitions | 8 prior declarations | allowed ['Classical.choice', 'Quot.sound', 'propext']
+$ leanchecker --fresh --verbose Compare
+replaying Compare with --fresh
+exit 0
+PASS Compare | fresh kernel replay of import closure
+PASS all source compilation, type and axiom reports, and both kernel replays
