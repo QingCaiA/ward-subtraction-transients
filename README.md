@@ -1,5 +1,7 @@
 # Quadratic transients on a line of three-move subtraction games
 
+**Literature update · 24 December 2026.** [Low, Theorem 1.1](https://arxiv.org/abs/2612.36820v1), subsequently proved equality of the two least eventual periods for every ordinary three-move game. This leaves the exact value and the two onsets to be determined. Here they are computed on the line c − b = 2(b − 2a) with 2a < b < c < 3a. [Jo's related family](https://doi.org/10.5281/zenodo.25294953) has b = a + p with p > 2a, hence b > 3a.
+
 [中文摘要](CHINESE.md) · [Theorems and proofs](PROOF.md) · [Prior work and search limits](PRIORITY.md) · [Lean transcript](verification.txt)
 
 **One additional move can simultaneously multiply the least period and divide the preperiod by arbitrarily large factors.** This holds for both the Sprague–Grundy sequence and the win/loss sequence. The extra move can be the sole integer between the two largest moves. See [`one_move`](Compare.lean).

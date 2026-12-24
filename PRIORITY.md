@@ -1,5 +1,7 @@
 # Choice of problem, prior work and priority
 
+**Literature update · 24 December 2026.** [Low, Theorem 1.1](https://arxiv.org/abs/2612.36820v1), subsequently proved equality of the two least eventual periods for every ordinary three-move game. This leaves the exact value and the two onsets to be determined. Here they are computed on the line c − b = 2(b − 2a) with 2a < b < c < 3a. [Jo's related family](https://doi.org/10.5281/zenodo.25294953) has b = a + p with p > 2a, hence b > 3a.
+
 Reviewed 12 December 2026, including a second comparison after formalizing the results. Dates refer to the indicated submission, publication, file or repository record. This is a bounded priority review. **No global mathematical priority, new general proof technique or first Lean formalization has been established.**
 
 ## Which old problem?
