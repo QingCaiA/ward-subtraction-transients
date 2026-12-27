@@ -1,0 +1,80 @@
+theorem Shift.joint : ∀ (k : Nat),
+  4 ≤ k →
+    Shift.cardMax (Shift.rules8 k) 8 (52 * k + 9) ∧
+      Shift.cardMax (Shift.rules9 k) 9 (52 * k + 9) ∧
+        ¬Shift.rules8 k (52 * k - 4) ∧
+          (∀ (s : Nat), Shift.rules9 k s ↔ Shift.rules8 k s ∨ s = 52 * k - 4) ∧
+            Shift.Exact (Shift.loss (Shift.tri k)) (6 * k * k - 8 * k + 3) 2 ∧
+              Shift.Exact (Shift.loss (Shift.quad k)) (4 * k + 1) (6 * k - 2) ∧
+                Shift.Normal (Shift.rules8 k) (Ward.sg (Shift.rules8 k)) ∧
+                  Shift.Normal (Shift.rules9 k) (Ward.sg (Shift.rules9 k)) ∧
+                    (∀ (n : Nat), Ward.sg (Shift.rules8 k) n = 0 ↔ Ward.sg (Shift.rules9 k) n = 0) ∧
+                      Shift.Schedule (Ward.sg (Shift.rules8 k)) (13 * (6 * k * k - 2 * k + 3) - 4) 26 ∧
+                        Shift.Schedule (Ward.sg (Shift.rules9 k)) (13 * (10 * k + 1) - 30) (13 * (6 * k - 2)) ∧
+                          (∀ (n : Nat), n < 130 * k - 33 → Ward.sg (Shift.rules8 k) n = Ward.sg (Shift.rules9 k) n) ∧
+                            Ward.sg (Shift.rules8 k) (130 * k - 33) = 4 ∧ Ward.sg (Shift.rules9 k) (130 * k - 33) = 5 :=
+fun k hk =>
+  And.casesOn (Shift.layout hk) fun c right =>
+    And.casesOn right fun d right =>
+      And.casesOn right fun h e =>
+        have u := Shift.normal_game (Shift.starts_tri hk);
+        have v := Shift.normal_game (Shift.starts_quad hk);
+        ⟨c,
+          ⟨d,
+            ⟨h,
+              ⟨e,
+                ⟨Shift.tri_exact hk,
+                  ⟨Shift.quad_exact hk,
+                    id
+                      (id
+                        (Eq.mpr
+                          (id
+                            (congrArg
+                              (fun _a =>
+                                Shift.Normal (PureGame.liftMoves (Shift.tri k)) _a ∧
+                                  Shift.Normal (PureGame.liftMoves (Shift.quad k))
+                                      (Ward.sg (PureGame.liftMoves (Shift.quad k))) ∧
+                                    (∀ (n : Nat), _a n = 0 ↔ Ward.sg (PureGame.liftMoves (Shift.quad k)) n = 0) ∧
+                                      Shift.Schedule _a (13 * (6 * k * k - 2 * k + 3) - 4) 26 ∧
+                                        Shift.Schedule (Ward.sg (PureGame.liftMoves (Shift.quad k)))
+                                            (13 * (10 * k + 1) - 30) (13 * (6 * k - 2)) ∧
+                                          (∀ (n : Nat),
+                                              n < 130 * k - 33 → _a n = Ward.sg (PureGame.liftMoves (Shift.quad k)) n) ∧
+                                            _a (130 * k - 33) = 4 ∧
+                                              Ward.sg (PureGame.liftMoves (Shift.quad k)) (130 * k - 33) = 5)
+                              u.right.left))
+                          (Eq.mpr
+                            (id
+                              (congrArg
+                                (fun _a =>
+                                  Shift.Normal (PureGame.liftMoves (Shift.tri k))
+                                      (PureGame.game (Shift.tri k) (Shift.loss (Shift.tri k)) (2 * k - 1)) ∧
+                                    Shift.Normal (PureGame.liftMoves (Shift.quad k)) _a ∧
+                                      (∀ (n : Nat),
+                                          PureGame.game (Shift.tri k) (Shift.loss (Shift.tri k)) (2 * k - 1) n = 0 ↔
+                                            _a n = 0) ∧
+                                        Shift.Schedule
+                                            (PureGame.game (Shift.tri k) (Shift.loss (Shift.tri k)) (2 * k - 1))
+                                            (13 * (6 * k * k - 2 * k + 3) - 4) 26 ∧
+                                          Shift.Schedule _a (13 * (10 * k + 1) - 30) (13 * (6 * k - 2)) ∧
+                                            (∀ (n : Nat),
+                                                n < 130 * k - 33 →
+                                                  PureGame.game (Shift.tri k) (Shift.loss (Shift.tri k)) (2 * k - 1) n =
+                                                    _a n) ∧
+                                              PureGame.game (Shift.tri k) (Shift.loss (Shift.tri k)) (2 * k - 1)
+                                                    (130 * k - 33) =
+                                                  4 ∧
+                                                _a (130 * k - 33) = 5)
+                                v.right.left))
+                            ⟨u,
+                              ⟨v,
+                                ⟨fun n =>
+                                  Iff.of_eq
+                                    (Eq.trans
+                                      (congrFun
+                                        (PureGame.game_zero (Shift.tri k) (Shift.loss (Shift.tri k)) (2 * k - 1)) n)
+                                      (Eq.symm
+                                        (congrFun
+                                          (PureGame.game_zero (Shift.quad k) (Shift.loss (Shift.quad k)) (2 * k - 1))
+                                          n))),
+                                  ⟨Shift.eight hk, ⟨Shift.nine hk, Shift.first_difference hk⟩⟩⟩⟩⟩)))⟩⟩⟩⟩⟩⟩

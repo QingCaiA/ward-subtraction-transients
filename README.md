@@ -1,3 +1,15 @@
+## [Version 2 · 增加一个内部步长，胜负全同而 SG 周期与前周期反向变化](OneMove/README.md)
+
+**One extra subtraction move preserves all outcomes while lengthening the Grundy period and shortening its preperiod**
+
+In two normal-play subtraction game families with eight and nine moves, adding one internal move preserves every outcome and the maximum move. The least eventual Grundy period grows by a factor of 3k−1 while the earliest onset drops from quadratic to linear in k, for every integer k ≥ 4. We also give the first divergence and a two-column test for the encoding. We do not claim minimal move counts or priority for unbounded period ratios.
+
+This software archive contains Lean 4.36.0 sources, Chinese mathematical notes and verification records. Formal verification covers the stated Lean declarations. QingCaiA directed the research. OpenAI Codex developed proofs, code and documentation. Gemini Helium provided static review of selected materials. No independent human peer review or claim of priority.
+
+[Report](OneMove/研究报告.md) · [Reproduction](OneMove/验收与复现.md) · [Previous snapshot](https://github.com/QingCaiA/ward-subtraction-transients/tree/22a3f7642a7de13f52715a9f2812e4d7f7a79f47)
+
+---
+
 # Quadratic transients on a line of three-move subtraction games
 
 **Literature update · 24 December 2026.** [Low, Theorem 1.1](https://arxiv.org/abs/2612.36820v1), subsequently proved equality of the two least eventual periods for every ordinary three-move game. This leaves the exact value and the two onsets to be determined. Here they are computed on the line c − b = 2(b − 2a) with 2a < b < c < 3a. [Jo's related family](https://doi.org/10.5281/zenodo.25294953) has b = a + p with p > 2a, hence b > 3a.

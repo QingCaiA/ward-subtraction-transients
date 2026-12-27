@@ -1,0 +1,47 @@
+PASS normalized R16 440 lines
+PASS normalized R18 101 lines
+PASS normalized R30 558 lines
+slots 3256 names 3228 copies 28
+kinds Counter({'theorem': 3050, 'definition': 197, 'generated-rec': 3, 'inductive': 2, 'constructor': 2, 'recursor': 2})
+named Counter({'public': 274, 'private': 176})
+entry Counter({'theorem': 16, 'definition': 4})
+Shift.joint reach 1369
+Shift.joint -> Shift.layout
+Shift.joint -> Shift.normal_game
+Shift.joint -> Shift.eight
+Shift.joint -> Shift.nine
+Shift.joint -> Shift.first_difference
+Shift.joint -> Shift.first_difference -> Shift.source_split
+Shift.joint -> Shift.eight -> Shift.sg_spec
+Shift.joint -> Shift.eight -> Shift.lost
+Shift.joint -> Shift.normal_game -> Shift.same_mex
+Shift.joint -> Shift.normal_game -> Shift.zero_heap
+Shift.joint -> Shift.tri_exact
+Shift.joint -> Shift.quad_exact
+Shift.joint -> Shift.tri_exact -> Ward.Params.outcome_period_iff
+Shift.joint -> Shift.quad_exact -> Ward.Params.interval_periods
+Shift.joint -> Shift.quad_exact -> Ward.Params.interval_periods -> Band.Params.outcome_period_iff
+Shift.joint -> Shift.first_difference -> Shift.source_split -> Ward.Params.first_divergence
+Shift.joint -> Shift.normal_game -> Shift.same_mex -> Ward.Params.legacy_sg
+Shift.joint -> Shift.normal_game -> PureGame.transfer
+Shift.joint -> Shift.normal_game -> PureGame.transfer -> PureGame.encode
+Shift.joint -> Shift.eight -> Shift.schedule -> PureGame.decode_tail
+Shift.joint -> Shift.normal_game -> PureGame.least_profile
+Shift.joint -> Shift.normal_game -> PureGame.game_bound
+Shift.joint -> Shift.normal_game -> PureGame.unique
+Shift.joint -> Shift.eight -> Shift.schedule
+Shift.joint -> Shift.eight -> Shift.schedule -> Shift.common_cut
+Shift.joint -> Shift.eight -> Shift.aligned -> Shift.last_row
+Shift.joint -> Shift.eight -> Shift.aligned -> Shift.last_row -> Shift.two_tests
+Shift.joint -> Shift.eight -> Shift.aligned
+Shift.joint -> Shift.nine -> Shift.filled
+Shift.joint -> Shift.nine -> Shift.filled -> Shift.nine_direct
+Shift.joint -> Shift.nine -> Shift.filled -> Shift.masked
+Shift.joint -> Shift.first_difference -> Shift.equal_rows -> Shift.early_shadow
+source theorems reachable 193
+Shift.window reach 65
+Shift.window -> Shift.finite_test
+Shift.window -> Shift.finite_test -> Shift.two_tests
+Shift.window -> Shift.finite_test -> Shift.mark_stable
+Shift.window -> Shift.previous
+PASS post-build cross-check
