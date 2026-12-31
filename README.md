@@ -1,3 +1,17 @@
+# Periods and transients in subtraction games
+
+[中文](CHINESE.md)
+
+These studies track the least eventual period and the earliest heap at which repetition begins. One classifies a line of three-move games. The other holds the entire outcome sequence fixed while changing the Grundy sequence.
+
+| Study | Result and scope |
+| --- | --- |
+| [Three moves](#base-results) | For 2a < b < c < 3a and c − b = 2(b − 2a), the results give exact periods, both starting indices and an inverse classification. |
+| [One additional move](OneMove/README.md) | For each integer k ≥ 4, adding the move 52k − 4 to the specified eight-move game preserves every outcome and the largest move. The Grundy period grows by a factor of 3k − 1 while the earliest Grundy onset drops from quadratic to linear in k. |
+
+<details>
+<summary>Study notes, verification scope and version history</summary>
+
 ## [Version 2 · 增加一个内部步长，胜负全同而 SG 周期与前周期反向变化](OneMove/README.md)
 
 **One extra subtraction move preserves all outcomes while lengthening the Grundy period and shortening its preperiod**
@@ -8,9 +22,11 @@ This software archive contains Lean 4.36.0 sources, Chinese mathematical notes a
 
 [Report](OneMove/研究报告.md) · [Reproduction](OneMove/验收与复现.md) · [Previous snapshot](https://github.com/QingCaiA/ward-subtraction-transients/tree/22a3f7642a7de13f52715a9f2812e4d7f7a79f47)
 
----
+</details>
 
-# Quadratic transients on a line of three-move subtraction games
+## Base results
+
+**Quadratic transients on a line of three-move subtraction games**
 
 **Literature update · 24 December 2026.** [Low, Theorem 1.1](https://arxiv.org/abs/2612.36820v1), subsequently proved equality of the two least eventual periods for every ordinary three-move game. This leaves the exact value and the two onsets to be determined. Here they are computed on the line c − b = 2(b − 2a) with 2a < b < c < 3a. [Jo's related family](https://doi.org/10.5281/zenodo.25294953) has b = a + p with p > 2a, hence b > 3a.
 
